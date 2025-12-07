@@ -1,0 +1,16 @@
+# pinned core libs
+numpy==1.21.6
+
+# project dependencies
+streamlit>=1.24
+pypdf>=3.9
+pdfplumber>=0.9.0
+sentence-transformers>=2.2.2
+faiss-cpu==1.12.0
+transformers>=4.40
+torch>=2.1.0
+sentencepiece
+tqdm
+python-multipart
+# optional OpenAI usage
+openai>=1.0.0
